@@ -5,7 +5,7 @@ Welcome to the ComicRackAPIServer wiki!
 `reg add "HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\System" /v "EnableLinkedConnections" /t REG_DWORD /d 0x00000001 /f`
 
 
-_**Running without Admin mode**_
+_**Running without Admin mode(Tried this and it works, but did not test it much)**_
 
 Note that on Windows hosts a HttpListenerException may be thrown with an Access Denied message. To resolve this the URL has to be added to the ACL.
 
